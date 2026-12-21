@@ -1,0 +1,1 @@
+Dateien entpacken und im bisherigen GitHub-Pages-Verzeichnis ersetzen. Vorher Daten sichern.
