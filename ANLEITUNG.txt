@@ -1,4 +1,0 @@
-DARTJU ELITE 17.0
-Dateien entpacken und im bisherigen GitHub Pages Ordner ersetzen. ZIP nicht direkt hochladen.
-App am iPad mit Internet starten und erneut oeffnen. Vorher Daten sichern.
-Visual in this file was generated with Microsoft Copilot.
